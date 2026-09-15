@@ -1512,7 +1512,7 @@ blockquote,
 }
 
 .author-intro {
-  padding-bottom: 3.5rem;
+  padding: 2rem 0 3.5rem;
 }
 
 .author-profile-layout {
@@ -1520,6 +1520,10 @@ blockquote,
   display: grid;
   gap: 2.25rem;
   grid-template-columns: 200px minmax(0, 760px);
+}
+
+.author-profile-layout--no-photo {
+  grid-template-columns: minmax(0, 950px);
 }
 
 .author-profile-photo {
@@ -1547,6 +1551,7 @@ blockquote,
   font-weight: 900;
   letter-spacing: 0.08em;
   margin-top: 0.8rem;
+  text-align: left;
   text-transform: uppercase;
 }
 
@@ -1555,6 +1560,7 @@ blockquote,
   line-height: 1.7;
   margin-top: 1rem;
   max-width: 720px;
+  text-align: left;
 }
 
 .author-academic-details {

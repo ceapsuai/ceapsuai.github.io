@@ -64,9 +64,13 @@ function renderAuthorPage(data) {
 }
 
 function renderAuthorPhoto(profile, authorName) {
+  const layout = document.querySelector(".author-profile-layout");
   const wrapper = document.querySelector("[data-author-photo-wrapper]");
   const image = document.querySelector("[data-author-photo]");
-  if (!wrapper || !image || !profile?.image) return;
+  const hasImage = Boolean(profile?.image);
+
+  layout?.classList.toggle("author-profile-layout--no-photo", !hasImage);
+  if (!wrapper || !image || !hasImage) return;
 
   image.src = profile.image;
   image.alt = `Retrato de ${authorName}`;
