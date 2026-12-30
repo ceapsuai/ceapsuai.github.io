@@ -5,7 +5,7 @@
     "fullName": "Club de Economía, Actualidad Política y Sociedad",
     "pageTitle": "CEAPS | Club de Economía, Actualidad Política y Sociedad",
     "description": "CEAPS reúne análisis, debate e investigación sobre economía, actualidad política y sociedad desde una mirada universitaria.",
-    "email": "contacto@ceaps.cl",
+    "email": "ceaps@alumnos.uai.cl",
     "founded": "2026"
   },
   "types": {
@@ -69,7 +69,7 @@
     "newsletter": {
       "kicker": "Publicación quincenal",
       "title": "Boletín CEAPS",
-      "description": "Ediciones periódicas para seguir el pulso político, económico y social.",
+      "description": "Dos ediciones al mes para seguir el pulso político, económico y social.",
       "cta": "Suscribirse al boletín"
     },
     "columns": {
@@ -146,8 +146,8 @@
         "name": "Martín Castillo Jiménez",
         "role": "Presidente",
         "authorId": "martin-castillo-jimenez",
-        "image": "assets/img/equipo/presidente.jpeg",
-        "text": "Encargado de coordinar la dirección general del club, impulsar la agenda editorial y promover espacios de conversación sobre economía, actualidad política y sociedad.\n\nEstudiante de Ingeniería Comercial y del Magíster en Economía y Políticas Públicas de la Universidad Adolfo Ibáñez. Sus principales intereses son la historia de Asia, especialmente de China, y cómo esta ha transformado el panorama internacional.",
+        "image": "assets/img/equipo/martin-castillo.jpg",
+        "text": "Encargado de coordinar la dirección general del club, impulsar la agenda editorial y promover espacios de conversación sobre economía, actualidad política y sociedad.\n\nEgresado de Ingeniería Comercial y del Magíster en Economía y Políticas Públicas de la Universidad Adolfo Ibáñez. Sus principales intereses son la historia de Asia, especialmente de China, y cómo esta ha transformado el panorama internacional.",
         "email": "martincastillo@alumnos.uai.cl",
         "link": ""
       },
@@ -156,16 +156,8 @@
         "role": "Vicepresidente y Director del Departamento de Vinculación con el Medio",
         "authorId": "maximiliano-osorio-requena",
         "image": "assets/img/equipo/vicepresidente.jpg",
-        "text": "Encargado de apoyar la coordinación estratégica del club, fortalecer la gestión interna y liderar la vinculación con el mundo académico, público y político mediante actividades, redes de contacto e iniciativas institucionales.\n\nEstudiante del Magíster en Economía y Políticas Públicas de la Universidad Adolfo Ibáñez.",
+        "text": "Encargado de apoyar la coordinación estratégica del club, fortalecer la gestión interna y liderar la vinculación con el mundo académico, público y político mediante actividades, redes de contacto e iniciativas institucionales.\n\nEgresado del Magíster en Economía y Políticas Públicas de la Universidad Adolfo Ibáñez.",
         "email": "maxiosorio@alumnos.uai.cl",
-        "link": ""
-      },
-      {
-        "name": "Martín Jorquera Paredes",
-        "role": "Secretario General y Miembro del Departamento de Vinculación con el Medio",
-        "image": "assets/img/equipo/vinculacion1.jpg",
-        "text": "Encargado de apoyar la vinculación del CEAPS con el mundo público, académico, político y social, colaborando en la organización de charlas, visitas institucionales y espacios de encuentro que acerquen a la comunidad universitaria.\n\nEstudiante del Magíster en Economía y Políticas Públicas de la Universidad Adolfo Ibáñez. Sus principales intereses son las consultorías en el mundo público, la eficiencia tecnológica y la mejora de procesos.",
-        "email": "martjorquera@alumnos.uai.cl",
         "link": ""
       },
       {
@@ -232,8 +224,8 @@
       "id": "martin-castillo-jimenez",
       "name": "Martín Castillo Jiménez",
       "role": "Presidente y cofundador de CEAPS",
-      "image": "assets/img/equipo/presidente.jpeg",
-      "bio": "Estudiante de Ingeniería Comercial y del Magíster en Economía y Políticas Públicas de la Universidad Adolfo Ibáñez. Sus intereses se concentran en economía política, políticas públicas, relaciones internacionales y Asia-Pacífico.",
+      "image": "assets/img/equipo/martin-castillo.jpg",
+      "bio": "Egresado de Ingeniería Comercial y del Magíster en Economía y Políticas Públicas de la Universidad Adolfo Ibáñez. Sus intereses se concentran en economía política, políticas públicas, relaciones internacionales y Asia-Pacífico.",
       "links": [
         {
           "label": "LinkedIn",
@@ -334,7 +326,7 @@
     {
       "id": "alineamiento",
       "type": "opinion",
-      "category": "estudiante",
+      "category": "estudiantil",
       "title": "Alineamiento",
       "summary": "Una reflexión sobre los riesgos de la inteligencia artificial y la necesidad de alinear su desarrollo con principios éticos y objetivos colectivos.",
       "excerpt": "El desafío no es solo alinear la inteligencia artificial: también exige un alineamiento entre los países para que su desarrollo beneficie a toda la especie.",
@@ -457,13 +449,13 @@
       "type": "newsletter",
       "category": "boletin",
       "issue": "Edición N.º 2",
-      "title": "Boletín semanal CEAPS: 17 al 23 de agosto de 2026",
+      "title": "Boletín quincenal CEAPS: 17 al 23 de agosto de 2026",
       "summary": "Cinco claves de la semana: el PIB chileno, la reforma de seguridad, la ruptura comercial entre Emiratos Árabes Unidos e Irán, los aranceles entre Estados Unidos y Canadá y la condena al fundador de Evergrande.",
       "excerpt": "Una lectura ampliada de la segunda edición del Boletín CEAPS, con contexto, cifras y fuentes para seguir la coyuntura nacional e internacional.",
       "date": "2026-08-24",
-      "image": "assets/img/boletines/boletin-semanal-17-23-agosto-2026-portada.png",
+      "image": "assets/img/boletines/boletin-quincenal-17-23-agosto-2026-portada.png",
       "tags": [
-        "Boletín semanal",
+        "Boletín quincenal",
         "Chile",
         "Internacional",
         "Economía",
@@ -472,7 +464,7 @@
       "body": [
         {
           "type": "lead",
-          "text": "Esta es la versión web ampliada de la segunda edición del Boletín Semanal CEAPS. Reúne cinco noticias verificadas entre el 17 y el 23 de agosto de 2026, con dos temas nacionales y tres internacionales. Las cifras y antecedentes corresponden al cierre editorial del 23 de agosto."
+          "text": "Esta es la versión web ampliada de la segunda edición del Boletín Quincenal CEAPS. Reúne cinco noticias verificadas entre el 17 y el 23 de agosto de 2026, con dos temas nacionales y tres internacionales. Las cifras y antecedentes corresponden al cierre editorial del 23 de agosto."
         },
         {
           "type": "heading",
@@ -565,13 +557,13 @@
       "type": "newsletter",
       "category": "boletin",
       "issue": "Edición N.º 1",
-      "title": "Boletín semanal CEAPS: 10 al 16 de agosto de 2026",
+      "title": "Boletín quincenal CEAPS: 10 al 16 de agosto de 2026",
       "summary": "Seis claves de la semana: la capitalización de Codelco, la reforma de seguridad, la indemnización a todo evento, el estrecho de Ormuz, el terremoto en Colombia y la campaña presidencial brasileña.",
       "excerpt": "Una lectura ampliada de la primera edición del Boletín CEAPS, con contexto y fuentes para seguir la coyuntura nacional e internacional.",
       "date": "2026-08-17",
-      "image": "assets/img/boletines/boletin-semanal-10-16-agosto-2026-portada.png",
+      "image": "assets/img/boletines/boletin-quincenal-10-16-agosto-2026-portada.png",
       "tags": [
-        "Boletín semanal",
+        "Boletín quincenal",
         "Chile",
         "Internacional",
         "Economía",
@@ -580,7 +572,7 @@
       "body": [
         {
           "type": "lead",
-          "text": "Esta es la versión web ampliada de la primera edición del Boletín Semanal CEAPS. Reúne seis noticias verificadas entre el 10 y el 16 de agosto de 2026, ordenadas en tres temas nacionales y tres internacionales. Las cifras y antecedentes corresponden al cierre editorial del 17 de agosto; cuando una medida seguía en estudio o tramitación, se indica expresamente."
+          "text": "Esta es la versión web ampliada de la primera edición del Boletín Quincenal CEAPS. Reúne seis noticias verificadas entre el 10 y el 16 de agosto de 2026, ordenadas en tres temas nacionales y tres internacionales. Las cifras y antecedentes corresponden al cierre editorial del 17 de agosto; cuando una medida seguía en estudio o tramitación, se indica expresamente."
         },
         {
           "type": "heading",

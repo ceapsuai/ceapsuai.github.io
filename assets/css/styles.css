@@ -795,6 +795,10 @@ blockquote,
   grid-template-columns: minmax(0, 1fr) minmax(280px, 0.74fr);
 }
 
+.newsletter-layout > * {
+  min-width: 0;
+}
+
 .newsletter-feature {
   display: block;
   min-height: 100%;
@@ -1429,7 +1433,7 @@ blockquote,
 .team-grid {
   display: grid;
   gap: 1.1rem;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .team-card {

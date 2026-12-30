@@ -64,7 +64,7 @@ function createMemberCard(member, data) {
   const authorId = member.authorId || slugify(member.name);
   const hasOpinionColumns = getItems(data, { type: "opinion" }).some((item) => matchesMemberAuthor(item, member, authorId));
 
-  if (member.authorId || hasOpinionColumns) {
+  if (hasOpinionColumns) {
     const columns = createElement("a", "team-link", "Columnas de opinión");
     columns.href = `autor.html?autor=${encodeURIComponent(authorId)}`;
     actions.append(columns);

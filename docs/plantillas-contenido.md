@@ -158,7 +158,7 @@ Para columna académica, usa:
   ],
   "cta": {
     "label": "Inscribirme",
-    "href": "mailto:contacto@ceaps.cl?subject=Inscripción%20evento%20CEAPS"
+    "href": "mailto:ceaps@alumnos.uai.cl?subject=Inscripción%20evento%20CEAPS"
   },
   "body": [
     {
@@ -205,7 +205,7 @@ Para columna académica, usa:
   ],
   "cta": {
     "label": "Postular",
-    "href": "mailto:contacto@ceaps.cl?subject=Postulación%20CEAPS"
+    "href": "mailto:ceaps@alumnos.uai.cl?subject=Postulación%20CEAPS"
   },
   "body": [
     {
